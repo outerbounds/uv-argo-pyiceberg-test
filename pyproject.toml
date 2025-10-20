@@ -1,0 +1,10 @@
+[project]
+name = "uv-pyice-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "outerbounds>=0.10.17",
+    "pyiceberg>=0.10.0",
+]
